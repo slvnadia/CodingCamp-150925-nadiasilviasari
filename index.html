@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster - Your Daily Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-brand">
+                <i class="fa-solid fa-list-check"></i> TaskMaster
+            </a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="app-container">
+            <header class="app-header">
+                <h1>Task Management</h1>
+                <p>Fokus pada apa yang penting hari ini.</p>
+            </header>
+
+            <section>
+                <form id="task-form">
+                    <div class="form-input-group">
+                        <input type="text" id="task-input" placeholder="e.g., Belajar JavaScript" required>
+                        <input type="date" id="date-input" title="Set a due date">
+                    </div>
+                    <button type="submit" class="add-task-btn">Add Task</button>
+                </form>
+
+                <div class="filter-controls">
+                    <label for="filter-tasks">Show:</label>
+                    <select id="filter-tasks">
+                        <option value="all">All Tasks</option>
+                        <option value="incomplete">Incomplete</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+
+                <div class="task-list-header">
+                    <span class="header-task">Task</span>
+                    <span class="header-date">Due Date</span>
+                    <span class="header-status">Status</span>
+                    <span class="header-action">Action</span>
+                </div>
+
+                <ul id="task-list" class="task-list">
+                    </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 TaskMaster. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
